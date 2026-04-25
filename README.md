@@ -1,2 +1,2 @@
-# Lottery-app
+# Lotto Pro
 Generador Mundial de Loterías Pro
